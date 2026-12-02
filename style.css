@@ -1,0 +1,43 @@
+/* One small stylesheet for every page. No web fonts, scripts or trackers. */
+:root {
+  --text: #111827;
+  --muted: #5b6472;
+  --bg: #f6f7f9;
+  --card: #ffffff;
+  --primary: #1f5fbf;
+  --border: #d9dee5;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--bg);
+}
+header.site, main, footer.site { max-width: 720px; margin: 0 auto; padding: 0 20px; }
+header.site { padding-top: 20px; }
+.brand { font-weight: 700; font-size: 20px; color: var(--text); text-decoration: none; }
+main { padding-bottom: 32px; }
+h1 { font-size: 30px; line-height: 1.25; margin: 28px 0 8px; }
+h2 { font-size: 21px; margin: 32px 0 8px; }
+a { color: var(--primary); }
+.muted { color: var(--muted); margin-top: 0; }
+.summary {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 4px 20px 8px;
+  margin: 20px 0;
+}
+.summary h2 { margin-top: 16px; }
+li { margin: 6px 0; }
+footer.site {
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 14px;
+  padding-top: 12px;
+  padding-bottom: 32px;
+}
