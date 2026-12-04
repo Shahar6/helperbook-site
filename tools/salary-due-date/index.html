@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Salary due-date calculator · HelperBook</title>
+<meta name="description" content="When must you pay your domestic helper? In Singapore, within 7 days after the end of the salary period. Find the date." />
+<link rel="stylesheet" href="../../style.css" />
+<script src="../../calc.js" defer></script>
+<script src="salary-due-date.js" defer></script>
+</head>
+<body>
+<header class="site">
+  <a href="../../" class="brand">HelperBook</a>
+  <nav class="site" aria-label="Main">
+    <a href="../../">Home</a>
+    <a href="../../tools/" aria-current="page">Free tools</a>
+    <a href="../../guides/">Guides</a>
+    <a href="../../support/">Support</a>
+  </nav>
+</header>
+<main>
+<h1>Salary due-date calculator</h1>
+  <p class="muted">MOM requires the salary to be paid no later than 7 days after the last day of the
+  salary period, and a salary period can be at most one month.</p>
+
+  <form class="calc" id="due-form" novalidate>
+    <div class="field">
+      <label for="month">Salary month</label>
+      <input id="month" name="month" type="month" aria-describedby="month-hint" />
+      <p class="hint" id="month-hint">For a salary period from the 1st to the last day of the month.</p>
+    </div>
+    <div class="field">
+      <label for="end">Or: the last day of the salary period</label>
+      <input id="end" name="end" type="date" aria-describedby="end-hint" />
+      <p class="hint" id="end-hint">If your helper's salary period doesn't follow the calendar month (for example 16th to 15th).</p>
+    </div>
+    <div class="result" id="result" aria-live="polite" hidden></div>
+    <noscript><p class="note">This calculator needs JavaScript. The rule is simple: the last day of
+    the salary period + 7 days.</p></noscript>
+  </form>
+
+  <h2>Example</h2>
+  <p>December 2026's salary (1 to 31 December) must be paid by Thursday, 7 January 2027.</p>
+
+  <h2>Sources</h2>
+  <ul class="sources">
+    <li><a href="https://www.mom.gov.sg/passes-and-permits/work-permit-for-foreign-domestic-worker/employers-guide/salary-guidelines">MOM: Salary guidelines for migrant domestic workers</a></li>
+  </ul>
+  <p class="sources">Rules last checked 26 November 2026. Not legal advice; MOM's pages are the final word.</p>
+</main>
+<footer class="site">
+  <p>HelperBook is not affiliated with the Ministry of Manpower. This site is not legal advice: check
+  current rules at <a href="https://www.mom.gov.sg">mom.gov.sg</a>.</p>
+  <p class="links">
+    <a href="../../support/">Support</a>
+    <a href="../../privacy/">Privacy Policy</a>
+    <a href="../../terms/">Terms of Use</a>
+  </p>
+</footer>
+</body>
+</html>

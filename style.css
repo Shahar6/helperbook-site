@@ -23,6 +23,7 @@ header.site { padding-top: 20px; }
 main { padding-bottom: 32px; }
 h1 { font-size: 30px; line-height: 1.25; margin: 28px 0 8px; }
 h2 { font-size: 21px; margin: 32px 0 8px; }
+h3 { font-size: 18px; margin: 20px 0 4px; }
 a { color: var(--primary); }
 .muted { color: var(--muted); margin-top: 0; }
 .summary {
@@ -40,4 +41,97 @@ footer.site {
   font-size: 14px;
   padding-top: 12px;
   padding-bottom: 32px;
+}
+
+/* ---- Navigation and footer links ---- */
+nav.site { display: flex; flex-wrap: wrap; gap: 4px 16px; margin-top: 6px; font-size: 16px; }
+nav.site a { text-decoration: none; padding: 6px 0; }
+nav.site a[aria-current="page"] { color: var(--text); font-weight: 600; }
+footer.site .links { display: flex; flex-wrap: wrap; gap: 4px 16px; }
+
+/* ---- Cards and lists of links ---- */
+.cards { list-style: none; padding: 0; display: grid; gap: 12px; }
+.cards li { margin: 0; }
+.cards a {
+  display: block;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 14px 18px;
+  text-decoration: none;
+  color: var(--text);
+}
+.cards a strong { color: var(--primary); display: block; }
+.cards a span { color: var(--muted); font-size: 15px; }
+
+/* ---- Calculator forms ---- */
+form.calc {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px 20px 20px;
+  margin: 20px 0;
+}
+.field { margin: 12px 0; }
+.field label { display: block; font-weight: 600; margin-bottom: 4px; }
+.field .hint { color: var(--muted); font-size: 15px; margin: 4px 0 0; }
+.field input, .field select {
+  font: inherit;
+  width: 100%;
+  max-width: 320px;
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: #fff;
+  color: var(--text);
+}
+.field input[aria-invalid="true"] { border-color: #b3261e; }
+.error { color: #b3261e; font-size: 15px; margin: 4px 0 0; }
+.result {
+  background: #e8eef8;
+  border-radius: 12px;
+  padding: 12px 20px;
+  margin: 16px 0;
+}
+.result .big { font-size: 26px; font-weight: 700; margin: 4px 0; }
+.result p { margin: 6px 0; }
+.note {
+  background: #fff4d6;
+  color: #6b4e00;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: 15px;
+}
+button.print {
+  font: inherit;
+  font-weight: 600;
+  min-height: 44px;
+  padding: 8px 20px;
+  border-radius: 12px;
+  border: 0;
+  background: var(--primary);
+  color: #fff;
+  cursor: pointer;
+}
+.sources { font-size: 15px; color: var(--muted); }
+.sources li { margin: 4px 0; }
+
+/* ---- Printable salary record ---- */
+table.record { width: 100%; border-collapse: collapse; font-size: 13px; background: #fff; }
+table.record th, table.record td { border: 1px solid #9aa3ae; padding: 6px; text-align: left; vertical-align: top; }
+table.record td { height: 34px; }
+.record-head { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 24px; margin: 12px 0; }
+.record-head div { border-bottom: 1px solid #9aa3ae; padding: 18px 0 2px; font-size: 13px; color: var(--muted); }
+.table-scroll { overflow-x: auto; }
+.print-only { display: none; }
+
+@media print {
+  @page { size: A4 landscape; margin: 12mm; }
+  body { background: #fff; font-size: 12px; }
+  header.site, footer.site, .no-print { display: none !important; }
+  main { max-width: none; padding: 0; }
+  h1 { font-size: 20px; margin: 0 0 4px; }
+  .print-only { display: block; }
+  .table-scroll { overflow: visible; }
 }

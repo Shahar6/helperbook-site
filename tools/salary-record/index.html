@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Printable salary record · HelperBook</title>
+<meta name="description" content="A free one-page salary record for the year, for you and your domestic helper to sign each month." />
+<link rel="stylesheet" href="../../style.css" />
+<script src="salary-record.js" defer></script>
+</head>
+<body>
+<header class="site">
+  <a href="../../" class="brand">HelperBook</a>
+  <nav class="site" aria-label="Main">
+    <a href="../../">Home</a>
+    <a href="../../tools/" aria-current="page">Free tools</a>
+    <a href="../../guides/">Guides</a>
+    <a href="../../support/">Support</a>
+  </nav>
+</header>
+<main>
+<div class="no-print">
+    <h1>Printable salary record</h1>
+    <p class="muted">Employers must keep salary records and show them to MOM if asked. This page
+    prints a simple record for one year (A4 landscape). Fill in a row each month when you pay, and
+    both sign it.</p>
+    <p><button type="button" class="print" id="print">Print this record</button></p>
+    <noscript><p>Use your browser's Print command (Ctrl+P, or Share → Print on an iPhone).</p></noscript>
+    <p>The HelperBook app keeps this record for you: an itemised payslip each month, signed by both
+    of you on your iPhone, exported as a PDF.</p>
+  </div>
+
+  <div class="print-only"><h1>Salary record</h1></div>
+  <div class="record-head">
+    <div>Employer's name</div>
+    <div>Helper's name</div>
+    <div>Year</div>
+    <div>Agreed monthly salary (S$)</div>
+  </div>
+  <div class="table-scroll">
+    <table class="record">
+      <thead>
+        <tr>
+          <th scope="col">Month</th>
+          <th scope="col">Basic salary (S$)</th>
+          <th scope="col">Rest days worked</th>
+          <th scope="col">Rest-day pay (S$)</th>
+          <th scope="col">Other pay (S$)</th>
+          <th scope="col">Total paid (S$)</th>
+          <th scope="col">Date paid</th>
+          <th scope="col">Paid by (bank / PayNow / cash)</th>
+          <th scope="col">Employer's signature</th>
+          <th scope="col">Helper's signature</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr><td>January</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+          <tr><td>February</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+          <tr><td>March</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+          <tr><td>April</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+          <tr><td>May</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+          <tr><td>June</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+          <tr><td>July</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+          <tr><td>August</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+          <tr><td>September</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+          <tr><td>October</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+          <tr><td>November</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+          <tr><td>December</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="sources">Pay no later than 7 days after the end of each salary period. Rest-day pay: at
+  least monthly salary ÷ 26 per rest day worked. Template from HelperBook (shahar6.github.io/helperbook-site). Not legal advice.</p>
+</main>
+<footer class="site">
+  <p>HelperBook is not affiliated with the Ministry of Manpower. This site is not legal advice: check
+  current rules at <a href="https://www.mom.gov.sg">mom.gov.sg</a>.</p>
+  <p class="links">
+    <a href="../../support/">Support</a>
+    <a href="../../privacy/">Privacy Policy</a>
+    <a href="../../terms/">Terms of Use</a>
+  </p>
+</footer>
+</body>
+</html>
