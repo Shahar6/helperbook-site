@@ -27,3 +27,13 @@ sources are linked on each page). The app's test `src/rules/__tests__/websiteCal
 this file from `C:\Dev\helperbook-site` and checks it gives exactly the app's answers, so when a
 rule changes, change it here too and run the app's tests. Update "Rules last checked" on the tool
 and guide pages at the same time.
+
+## At launch: switch on "Get the app"
+
+The home page, tools and guides say "Coming soon to the App Store" until the app is live. When
+HelperBook is on the App Store:
+
+1. App Store Connect → the app → App Information → copy the **Apple ID** (digits only).
+2. In `app-link.js`, set `var APP_STORE_ID = '<those digits>';`
+3. Commit and push. Every page now shows "Get HelperBook on the App Store", linking to
+   `https://apps.apple.com/app/id<digits>`.

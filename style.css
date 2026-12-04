@@ -135,3 +135,24 @@ table.record td { height: 34px; }
   .print-only { display: block; }
   .table-scroll { overflow: visible; }
 }
+
+/* ---- "Get the app" (app-link.js) ---- */
+.get-app-box {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 12px 20px;
+  margin: 28px 0 8px;
+}
+.get-app-box p { margin: 6px 0; }
+a.get-app {
+  display: inline-block;
+  min-height: 44px;
+  line-height: 44px;
+  padding: 0 20px;
+  border-radius: 12px;
+  background: var(--primary);
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+}
