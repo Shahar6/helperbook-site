@@ -33,7 +33,8 @@ and guide pages at the same time.
 The home page, tools and guides say "Coming soon to the App Store" until the app is live. When
 HelperBook is on the App Store:
 
-1. App Store Connect → the app → App Information → copy the **Apple ID** (digits only).
-2. In `app-link.js`, set `var APP_STORE_ID = '<those digits>';`
+1. The app's Apple ID is **6841073567** (App Store Connect → the app → App Information → Apple ID;
+   App Store page https://apps.apple.com/app/id6841073567, live only once the app is released).
+2. In `app-link.js`, set `var APP_STORE_ID = '6841073567';`
 3. Commit and push. Every page now shows "Get HelperBook on the App Store", linking to
    `https://apps.apple.com/app/id<digits>`.
