@@ -16,14 +16,15 @@
   var RULES = {
     // Daily rate = monthly salary / 26 (MOM FAQ: "$650 / 26 = $25").
     dailyRateDivisor: 26,
-    // Pay at least 1 day's salary for each rest day worked (or give a replacement rest day).
+    // Pay at least 1 day's salary for each rest day worked (or give a replacement rest day in the
+    // same month, by prior written agreement). Paid with the next monthly salary.
     restDayWorkedMinCompensationDays: 1,
     // Since 1 Jan 2023: at least 1 rest day a month must be taken, not paid out.
     minNonCompensableRestDaysPerMonth: 1,
     // Salary must be paid within 7 days after the last day of the salary period.
     paymentDeadlineDaysAfterPeriodEnd: 7,
     // The oldest "last checked" date of these rules in the app.
-    lastChecked: '2026-11-26',
+    lastChecked: '2026-12-05',
   };
 
   /** "650", "650.5", "S$1,234.50" → cents (integer). Null for anything else. */
